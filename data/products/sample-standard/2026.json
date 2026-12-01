@@ -24,14 +24,34 @@
         "to": "23:59",
         "electricity": [{"unit": "CHF_kWh", "value": 0.12}],
         "grid": [{"unit": "CHF_kWh", "value": 0.1}],
-        "regional_fees": [{"unit": "CHF_kWh", "value": 0.007}],
-        "total": [{"unit": "CHF_kWh", "value": 0.227}]
+        "total": [{"unit": "CHF_kWh", "value": 0.22}]
       }
     ],
     "dynamic": []
   },
   "missing": [],
-  "municipalities": [],
+  "regionalFees": {
+    "tariffs": ["regional-fees-municipal-and-cantonal-fees-ne7"],
+    "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf",
+    "cantons": [
+      {
+        "canton": "SZ",
+        "tariffs": ["regional-fees-municipal-and-cantonal-fees-ne7"],
+        "fixed": [],
+        "energy": [{"unit": "CHF_kWh", "value": 0}]
+      }
+    ],
+    "municipalities": [
+      {
+        "number": 11361,
+        "name": "Musteringen",
+        "tariffs": ["regional-fees-municipal-and-cantonal-fees-ne7"],
+        "fixed": [],
+        "energy": [{"unit": "CHF_kWh", "value": 0.007}],
+        "comments": ["Concession fee"]
+      }
+    ]
+  },
   "components": {
     "electricity": {
       "basis": "curated",
@@ -100,61 +120,14 @@
         "comment": "Metering tariff per metering point and month",
         "id": "metering-direct-metering-ne7"
       }
-    },
-    "regional_fees": {
-      "basis": "only",
-      "tariff": {
-        "tariffName": "Municipal and cantonal fees",
-        "tariffType": "regional_fees",
-        "tariffForm": "constant",
-        "customerVoltageLevel": 7,
-        "startDate": "2026-01-01",
-        "endDate": "2026-12-31",
-        "customerType": "All customers",
-        "prices": {
-          "municipalityTaxes": [
-            {
-              "municipalityNumber": 11361,
-              "municipalityName": "Musteringen",
-              "municipalityEnergy": [
-                {
-                  "months": [],
-                  "weekdays": [],
-                  "from": "00:00",
-                  "to": "00:00",
-                  "price": 0.007,
-                  "priceUnit": "CHF/kWh"
-                }
-              ],
-              "municipalityComment": "Concession fee"
-            }
-          ],
-          "cantonalTaxes": [
-            {
-              "cantonName": "SZ",
-              "cantonEnergy": [
-                {
-                  "months": [],
-                  "weekdays": [],
-                  "from": "00:00",
-                  "to": "00:00",
-                  "price": 0,
-                  "priceUnit": "CHF/kWh"
-                }
-              ]
-            }
-          ]
-        },
-        "id": "regional-fees-municipal-and-cantonal-fees-ne7"
-      }
     }
   },
   "_meta": {
-    "schemaVersion": "2.0",
+    "schemaVersion": "3.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "5.0.0",
+      "version": "6.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2026.json",

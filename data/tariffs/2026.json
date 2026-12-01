@@ -3,11 +3,11 @@
   "dsoName": "Energieversorgung Musteringen",
   "dsoNumber": 10000000001,
   "_meta": {
-    "schemaVersion": "2.0",
+    "schemaVersion": "3.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "5.0.0",
+      "version": "6.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -275,11 +275,13 @@
         "metering": {
           "tariff": "metering-direct-metering-ne7",
           "basis": "only"
-        },
-        "regional_fees": {
-          "tariff": "regional-fees-municipal-and-cantonal-fees-ne7",
-          "basis": "only"
         }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-municipal-and-cantonal-fees-ne7"
+        ],
+        "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
       }
     },
     {
@@ -299,11 +301,12 @@
         "metering": {
           "tariff": "metering-direct-metering-ne7",
           "basis": "only"
-        },
-        "regional_fees": {
-          "tariff": "regional-fees-municipal-and-cantonal-fees-ne7",
-          "basis": "only"
         }
+      },
+      "regionalFees": {
+        "tariffs": [
+          "regional-fees-municipal-and-cantonal-fees-ne7"
+        ]
       }
     }
   ]

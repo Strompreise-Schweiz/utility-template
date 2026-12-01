@@ -19,14 +19,14 @@
       "from": "2026-01-01",
       "to": "2026-12-31",
       "set": {
-        "regional_fees": [
+        "grid": [
           {
-            "unit": "CHF_kWh",
-            "value": 0.0016
+            "unit": "CHF_m",
+            "value": 0
           }
         ]
       },
-      "reason": "Example of a correction of day prices: the API has no regional fees. Value from the tariff sheet.",
+      "reason": "Example of a correction of day prices: the API sends no monthly base. Value from the tariff sheet.",
       "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
     }
   ],
@@ -40,8 +40,13 @@
       "components": {
         "electricity": "electricity-sample-energy-single-rate-ne7",
         "grid": "grid-sample-grid-single-rate-ne7",
-        "metering": "metering-direct-metering-ne7",
-        "regional_fees": "regional-fees-municipal-and-cantonal-fees-ne7"
+        "metering": "metering-direct-metering-ne7"
+      },
+      "regionalFees": {
+        "tariffNames": [
+          "Municipal and cantonal fees"
+        ],
+        "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
       }
     },
     {
@@ -52,8 +57,7 @@
       "components": {
         "electricity": "electricity-sample-energy-dual-rate-ne7",
         "grid": "grid-sample-grid-single-rate-ne7",
-        "metering": "metering-direct-metering-ne7",
-        "regional_fees": "regional-fees-municipal-and-cantonal-fees-ne7"
+        "metering": "metering-direct-metering-ne7"
       }
     }
   ]

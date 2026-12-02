@@ -36,19 +36,29 @@
     "cantons": [
       {
         "canton": "SZ",
-        "tariffs": ["regional-fees-municipal-and-cantonal-fees-ne7"],
-        "fixed": [],
-        "energy": [{"unit": "CHF_kWh", "value": 0}]
+        "entries": [
+          {
+            "tariff": "regional-fees-municipal-and-cantonal-fees-ne7",
+            "name": "Municipal and cantonal fees",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0}]
+          }
+        ]
       }
     ],
     "municipalities": [
       {
         "number": 11361,
         "name": "Musteringen",
-        "tariffs": ["regional-fees-municipal-and-cantonal-fees-ne7"],
-        "fixed": [],
-        "energy": [{"unit": "CHF_kWh", "value": 0.007}],
-        "comments": ["Concession fee"]
+        "entries": [
+          {
+            "tariff": "regional-fees-municipal-and-cantonal-fees-ne7",
+            "name": "Municipal and cantonal fees",
+            "comment": "Concession fee",
+            "fixed": [],
+            "energy": [{"unit": "CHF_kWh", "value": 0.007}]
+          }
+        ]
       }
     ]
   },
@@ -123,11 +133,11 @@
     }
   },
   "_meta": {
-    "schemaVersion": "3.0",
+    "schemaVersion": "4.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "6.0.0",
+      "version": "7.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "tariffs": "tariffs/2026.json",

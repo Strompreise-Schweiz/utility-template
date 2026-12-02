@@ -43,9 +43,6 @@
         "metering": "metering-direct-metering-ne7"
       },
       "regionalFees": {
-        "tariffNames": [
-          "Municipal and cantonal fees"
-        ],
         "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
       }
     },

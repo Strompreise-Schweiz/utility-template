@@ -3,11 +3,11 @@
   "dsoName": "Energieversorgung Musteringen",
   "dsoNumber": 10000000001,
   "_meta": {
-    "schemaVersion": "4.0",
+    "schemaVersion": "5.0",
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "7.0.0",
+      "version": "8.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -260,7 +260,6 @@
     {
       "id": "sample-standard",
       "name": "Sample standard tariff (single rate)",
-      "status": "verified",
       "default": true,
       "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf",
       "components": {
@@ -287,7 +286,6 @@
     {
       "id": "sample-dual-rate",
       "name": "Sample dual rate",
-      "status": "suggested",
       "note": "Not checked against the price sheet yet.",
       "components": {
         "electricity": {

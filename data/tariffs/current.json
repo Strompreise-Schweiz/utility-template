@@ -7,7 +7,7 @@
     "vseVersion": "1.0.1",
     "generator": {
       "name": "tariff-core",
-      "version": "8.1.0",
+      "version": "9.0.0",
       "url": "https://github.com/Strompreise-Schweiz/tariff-core"
     },
     "year": 2026,
@@ -45,6 +45,27 @@
         "count": 1
       }
     ]
+  },
+  "basicSupply": {
+    "name": "Sample standard tariff (single rate)",
+    "electricity": {
+      "tariff": "electricity-sample-energy-single-rate-ne7",
+      "from": "project"
+    },
+    "grid": {
+      "tariff": "grid-sample-grid-single-rate-ne7",
+      "from": "project"
+    },
+    "metering": {
+      "tariff": "metering-direct-metering-ne7",
+      "from": "project"
+    },
+    "regionalFees": {
+      "tariffs": [
+        "regional-fees-municipal-and-cantonal-fees-ne7"
+      ],
+      "from": "project"
+    }
   },
   "tariffs": [
     {
@@ -280,7 +301,10 @@
         "tariffs": [
           "regional-fees-municipal-and-cantonal-fees-ne7"
         ],
-        "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
+        "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf",
+        "usual": [
+          "regional-fees-municipal-and-cantonal-fees-ne7"
+        ]
       }
     },
     {
@@ -303,6 +327,9 @@
       },
       "regionalFees": {
         "tariffs": [
+          "regional-fees-municipal-and-cantonal-fees-ne7"
+        ],
+        "usual": [
           "regional-fees-municipal-and-cantonal-fees-ne7"
         ]
       }

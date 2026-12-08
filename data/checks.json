@@ -91,6 +91,27 @@
         }
       ],
       "excluded": [],
+      "basicSupply": {
+        "name": "Sample standard tariff (single rate)",
+        "electricity": {
+          "tariff": "electricity-sample-energy-single-rate-ne7",
+          "from": "project"
+        },
+        "grid": {
+          "tariff": "grid-sample-grid-single-rate-ne7",
+          "from": "project"
+        },
+        "metering": {
+          "tariff": "metering-direct-metering-ne7",
+          "from": "project"
+        },
+        "regionalFees": {
+          "tariffs": [
+            "regional-fees-municipal-and-cantonal-fees-ne7"
+          ],
+          "from": "project"
+        }
+      },
       "vse": {
         "1.0.0": {
           "valid": false,
@@ -121,28 +142,6 @@
       "incomplete": [],
       "notes": [],
       "withoutTariff": []
-    }
-  ],
-  "products": [
-    {
-      "id": "sample-standard",
-      "year": 2026,
-      "default": true,
-      "missing": [],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": []
-    },
-    {
-      "id": "sample-dual-rate",
-      "year": 2026,
-      "default": false,
-      "missing": [],
-      "dynamic": [],
-      "days": 0,
-      "incomplete": [],
-      "notes": []
     }
   ]
 }

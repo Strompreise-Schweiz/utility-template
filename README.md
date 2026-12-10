@@ -34,13 +34,13 @@ entry under `prices` in `config/source.json`.
 | Folder | Holds | Changed by |
 |---|---|---|
 | `config/source.json` | where the data comes from | a person |
-| `curation/<year>.json` | corrections and products, each with a reason | a person |
+| `curation/<year>.json` | corrections and customer groups, each with a reason | a person |
 | `data/sources/` | the files of the utility, unchanged: the yearly file and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected. The day prices of a dynamic tariff are an addition to the yearly file of their year, in `<year>/<tariff>/<date>.json` | GitHub Actions |
 | `data/checks.json` | what is wrong with all of the above | GitHub Actions |
 
-`basicSupply` in `data/tariffs/<year>.json` names the tariffs a household in the basic supply has without
-choosing anything. Nothing is summed.
+`customerGroups` in `data/tariffs/<year>.json` says which tariffs belong together. `standard` is the basic
+supply of a household. Nothing is summed.
 
 `curation/<year>.source.json` is a hand-written yearly file, only for a utility without usable JSON.
 
@@ -51,12 +51,20 @@ choosing anything. Nothing is summed.
    file by hand as `curation/<year>.source.json` and enter it as `file`.
 3. For dynamic tariffs, add an entry under `prices` with exactly the `prices.dynamic.url` of the
    yearly file, and start "Update prices" by hand once.
-4. `basicSupply` needs no work if the utility marks one electricity and one grid tariff with
-   `standardBasegroup`. Otherwise add a product with `"default": true` to `curation/<year>.json`. For
-   other products, such as dynamic ones, take the proposals of `suggest-products.ts` and check them
-   against the price sheet.
+4. The group `standard` needs no work if the utility marks one electricity and one grid tariff with
+   `standardBasegroup`. Otherwise name them in an entry `standard` under `customerGroups` in
+   `curation/<year>.json`, as here. Add other groups, such as a dynamic tariff, the same way.
 
 See [`adding-organization.md`](https://github.com/Strompreise-Schweiz/tariff-core/blob/main/docs/adding-organization.md).
+
+## Fixing the data
+
+1. `data/checks.json` lists what is wrong, per year. `owner` says who has to act:
+   `utility` (wrong in the file of the utility), `project` (curation or configuration here) or `none`.
+2. Fix it in `curation/<year>.json`, each change with a `reason`. The
+   [table in tariff-core](https://github.com/Strompreise-Schweiz/tariff-core#what-a-person-does) says
+   which entry fixes what.
+3. Push. "Update tariffs" rebuilds `data/`. The file of the utility stays unchanged in `data/sources/`.
 
 ## Workflows
 

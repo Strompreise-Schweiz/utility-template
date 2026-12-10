@@ -30,32 +30,21 @@
       "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
     }
   ],
-  "products": [
+  "customerGroups": [
     {
-      "id": "sample-standard",
+      "id": "standard",
       "name": "Sample standard tariff (single rate)",
-      "status": "verified",
-      "default": true,
-      "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf",
-      "components": {
-        "electricity": "electricity-sample-energy-single-rate-ne7",
-        "grid": "grid-sample-grid-single-rate-ne7",
-        "metering": "metering-direct-metering-ne7"
-      },
-      "regionalFees": {
-        "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
-      }
+      "electricity": "electricity-sample-energy-single-rate-ne7",
+      "grid": "grid-sample-grid-single-rate-ne7",
+      "metering": "metering-direct-metering-ne7",
+      "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
     },
     {
       "id": "sample-dual-rate",
       "name": "Sample dual rate",
-      "status": "suggested",
-      "note": "Not checked against the price sheet yet.",
-      "components": {
-        "electricity": "electricity-sample-energy-dual-rate-ne7",
-        "grid": "grid-sample-grid-single-rate-ne7",
-        "metering": "metering-direct-metering-ne7"
-      }
+      "electricity": "electricity-sample-energy-dual-rate-ne7",
+      "grid": "grid-sample-grid-single-rate-ne7",
+      "metering": "metering-direct-metering-ne7"
     }
   ]
 }

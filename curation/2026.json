@@ -30,7 +30,7 @@
       "sourceUrl": "https://www.ew-musteringen.ch/tarife-2026.pdf"
     }
   ],
-  "customerGroups": [
+  "products": [
     {
       "id": "standard",
       "name": "Sample standard tariff (single rate)",

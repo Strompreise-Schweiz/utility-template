@@ -91,7 +91,7 @@
         }
       ],
       "excluded": [],
-      "customerGroups": [
+      "products": [
         {
           "id": "standard",
           "name": "Sample standard tariff (single rate)",

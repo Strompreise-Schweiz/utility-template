@@ -34,12 +34,12 @@ entry under `prices` in `config/source.json`.
 | Folder | Holds | Changed by |
 |---|---|---|
 | `config/source.json` | where the data comes from | a person |
-| `curation/<year>.json` | corrections and customer groups, each with a reason | a person |
+| `curation/<year>.json` | corrections and products, each with a reason | a person |
 | `data/sources/` | the files of the utility, unchanged: the yearly file and in `days/` what the APIs sent | GitHub Actions |
 | `data/tariffs/` | all tariffs, repaired to VSE 1.0.1 and corrected. The day prices of a dynamic tariff are an addition to the yearly file of their year, in `<year>/<tariff>/<date>.json` | GitHub Actions |
 | `data/checks.json` | what is wrong with all of the above | GitHub Actions |
 
-`customerGroups` in `data/tariffs/<year>.json` says which tariffs belong together. `standard` is the basic
+`products` in `data/tariffs/<year>.json` says which tariffs belong together. `standard` is the basic
 supply of a household. Nothing is summed.
 
 `curation/<year>.source.json` is a hand-written yearly file, only for a utility without usable JSON.
@@ -51,9 +51,9 @@ supply of a household. Nothing is summed.
    file by hand as `curation/<year>.source.json` and enter it as `file`.
 3. For dynamic tariffs, add an entry under `prices` with exactly the `prices.dynamic.url` of the
    yearly file, and start "Update prices" by hand once.
-4. The group `standard` needs no work if the utility marks one electricity and one grid tariff with
-   `standardBasegroup`. Otherwise name them in an entry `standard` under `customerGroups` in
-   `curation/<year>.json`, as here. Add other groups, such as a dynamic tariff, the same way.
+4. The product `standard` needs no work if the utility marks one electricity and one grid tariff with
+   `standardBasegroup`. Otherwise name them in an entry `standard` under `products` in
+   `curation/<year>.json`, as here. Add other products, such as a dynamic tariff, the same way.
 
 See [`adding-organization.md`](https://github.com/Strompreise-Schweiz/tariff-core/blob/main/docs/adding-organization.md).
 
